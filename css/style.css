@@ -176,6 +176,12 @@ html[lang=en] [lang=el]{display:none!important}
 .adopt{padding:110px 0;background:var(--cream)}
 .adopt p{color:#6f6f66}
 .adopt-intro{margin-bottom:60px}
+.adopt-photo{position:relative;margin:0;width:min(440px,100%);justify-self:center;container-type:inline-size;box-shadow:0 30px 60px -30px rgba(40,40,20,.5)}
+.adopt-photo img{width:100%;aspect-ratio:1129/1400;object-fit:cover}
+.plate{position:absolute;left:49.5%;top:59.2%;width:17%;height:7.2%;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(1.5deg);
+  font-family:var(--serif);color:#3a3221;text-align:center;line-height:1.05;mix-blend-mode:multiply;opacity:.85}
+.plate b{font-weight:600;font-size:3.1cqw;letter-spacing:.08em}
+.plate span{font-size:2.2cqw;font-style:italic}
 .gift-note{background:#fff;border-left:3px solid var(--gold);padding:10px 14px;color:var(--ink)!important}
 .adopt-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:stretch}
 .adopt-card{background:#fff;padding:30px 26px;display:flex;flex-direction:column;box-shadow:0 20px 50px -35px rgba(40,40,20,.4);border-top:3px solid var(--sage)}

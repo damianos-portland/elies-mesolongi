@@ -22,7 +22,7 @@
       name: { el: "Ελιές Καλαμών", en: "Kalamon olives" },
       desc: { el: "Ώριμες στην άλμη για 10 με 11 μήνες. Σε βαζάκι με την υπογραφή μας.", en: "Matured in brine for 10 to 11 months. In a jar under our name." },
       price: null },
-    { img: "img/harvest.jpg", tag: { el: "Δώρο Χριστουγέννων", en: "Christmas gift" },
+    { img: "img/adopt.jpg", tag: { el: "Και για δώρο", en: "Also as a gift" },
       name: { el: "Υιοθέτησε ένα δέντρο", en: "Adopt an olive tree" },
       desc: { el: "Ένα δέντρο με το όνομά σας στο Χρυσοβέργι και 3 λίτρα αγουρέλαιο τον χρόνο.", en: "A tree with your name in Chrysovergi and 3 litres of early harvest oil a year." },
       price: 89 },
