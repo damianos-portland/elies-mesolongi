@@ -1,6 +1,6 @@
 {
   // ---------- settings (demo) ----------
-  const PHONE = "306900000000"; // TODO: real number
+  const PHONE = "306972504965";
   const PRODUCTS = [
     { img: "img/bottle.jpg", tag: { el: "Αριθμημένη παρτίδα", en: "Numbered batch" },
       name: { el: "Αγουρέλαιο 250ml", en: "Early harvest 250ml" },
@@ -22,10 +22,22 @@
       name: { el: "Ελιές Καλαμών", en: "Kalamon olives" },
       desc: { el: "Ώριμες στην άλμη για 10 με 11 μήνες. Σε βαζάκι με την υπογραφή μας.", en: "Matured in brine for 10 to 11 months. In a jar under our name." },
       price: null },
-    { img: "img/harvest.jpg", tag: { el: "Προπαραγγελία", en: "Pre-order" },
-      name: { el: "Μερίδιο σοδειάς 2027", en: "Harvest share 2027" },
-      desc: { el: "5 λίτρα το χρόνο σε δύο αποστολές, με την ανάλυση της παρτίδας.", en: "5 litres a year in two deliveries, with the batch analysis." },
-      price: 140 },
+    { img: "img/harvest.jpg", tag: { el: "Δώρο Χριστουγέννων", en: "Christmas gift" },
+      name: { el: "Υιοθέτησε ένα δέντρο", en: "Adopt an olive tree" },
+      desc: { el: "Ένα δέντρο με το όνομά σας στο Χρυσοβέργι και 3 λίτρα αγουρέλαιο τον χρόνο.", en: "A tree with your name in Chrysovergi and 3 litres of early harvest oil a year." },
+      price: 89 },
+  ];
+
+  const ADOPT = [
+    { name: { el: "Το δέντρο μου", en: "My tree" }, price: 89,
+      items: { el: ["6 × 500ml αγουρέλαιο σε 2 αποστολές", "Πινακίδα με το όνομά σας στο δέντρο", "Πιστοποιητικό και θέση στον χάρτη", "Φωτογραφίες 4 φορές τον χρόνο"],
+               en: ["6 × 500ml early harvest oil in 2 deliveries", "A sign with your name on the tree", "Certificate and map location", "Photos 4 times a year"] } },
+    { name: { el: "Η οικογένειά μου", en: "My family" }, price: 149, featured: true,
+      items: { el: ["Κουτί 5L + 2 × 500ml αγουρέλαιο", "Βαζάκι ελιές Καλαμών", "Όλα όσα έχει το «Δέντρο μου»", "Πρόσκληση στο μάζεμα για 4 άτομα"],
+               en: ["5L tin + 2 × 500ml early harvest oil", "A jar of Kalamon olives", "Everything in \u201cMy tree\u201d", "Harvest day invitation for 4"] } },
+    { name: { el: "Εταιρικό", en: "Corporate" }, price: 119, per: { el: "/ δέντρο, από 10 δέντρα", en: "/ tree, from 10 trees" },
+      items: { el: ["4 × 500ml ανά δέντρο με ετικέτα της εταιρείας σας", "Πινακίδα με το λογότυπό σας", "Ετήσιο βίντεο για τα social σας", "Ιδανικό για εταιρικά δώρα"],
+               en: ["4 × 500ml per tree with your company label", "A sign with your logo", "A yearly video for your socials", "Ideal for corporate gifts"] } },
   ];
 
   const $ = (s, r = document) => r.querySelector(s);
@@ -51,6 +63,14 @@
       </div>
     </article>`).join("");
 
+  $("#adoptGrid").innerHTML = ADOPT.map((a, i) => `
+    <article class="adopt-card reveal${a.featured ? " featured" : ""}">
+      <h3><span lang="el">${esc(a.name.el)}</span><span lang="en">${esc(a.name.en)}</span></h3>
+      <p class="adopt-price">${eur(a.price)} <small>${a.per ? `<span lang="el">${esc(a.per.el)}</span><span lang="en">${esc(a.per.en)}</span>` : `<span lang="el">/ χρόνο</span><span lang="en">/ year</span>`}</small></p>
+      <ul><span lang="el">${a.items.el.map((t) => `<li>${esc(t)}</li>`).join("")}</span><span lang="en">${a.items.en.map((t) => `<li>${esc(t)}</li>`).join("")}</span></ul>
+      <a class="btn${a.featured ? " gold" : ""} adopt-order" data-i="${i}" href="#" target="_blank" rel="noopener"><span lang="el">Θέλω να υιοθετήσω</span><span lang="en">I want to adopt</span></a>
+    </article>`).join("");
+
   const lang = () => document.documentElement.lang;
   const waHref = (text) => `https://wa.me/${PHONE}?text=${encodeURIComponent(text)}`;
   function refreshLinks() {
@@ -58,6 +78,10 @@
       const p = PRODUCTS[+a.dataset.i];
       const msg = lang() === "el" ? `Γεια σας! Θα ήθελα: ${p.name.el}` : `Hello! I would like: ${p.name.en}`;
       a.href = waHref(msg);
+    });
+    $$(".adopt-order").forEach((a) => {
+      const p = ADOPT[+a.dataset.i];
+      a.href = waHref(lang() === "el" ? `Γεια σας! Θέλω να υιοθετήσω ελαιόδεντρο: ${p.name.el} (${eur(p.price)})` : `Hello! I'd like to adopt an olive tree: ${p.name.en} (${eur(p.price)})`);
     });
     $("#waLink").href = waHref(lang() === "el" ? "Γεια σας! Θα ήθελα πληροφορίες για το αγουρέλαιο." : "Hello! I'd like information about your olive oil.");
     $("#viberLink").href = `viber://chat?number=%2B${PHONE}`;
