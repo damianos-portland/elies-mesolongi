@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 210"><style>@import url(https://fonts.googleapis.com/css2?family=EB+Garamond:wght@600&amp;family=Commissioner:wght@500);.b-shape{fill:#f7f1e1;stroke:rgba(196,154,69,.6);stroke-width:1.5}
+.b-line{fill:none;stroke:url(#gold);stroke-width:1.3}
+.b-stem{fill:none;stroke:url(#gold);stroke-width:2.6;stroke-linecap:round}
+.b-leaf{fill:url(#gold)}
+.b-olive{fill:url(#gold);stroke:#f7f1e1;stroke-width:1}
+.b-name{font:600 17px "EB Garamond",serif;letter-spacing:.1em;fill:#3b3d2f}
+.b-rule{stroke:url(#gold);stroke-width:1}
+.b-sub{font:500 7.2px Commissioner,sans-serif;letter-spacing:.3em;fill:#9a7a35}</style><defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6cf8a"/><stop offset=".5" stop-color="#c49a45"/><stop offset="1" stop-color="#a77c2e"/></linearGradient></defs>
+      <path class="b-shape" d="M8 202V80C8 38 40 8 80 8s72 30 72 72v122z"/>
+      <path class="b-line" d="M15 195V81c0-37 29-66 65-66s65 29 65 66v114z"/>
+      <g transform="translate(13 30) scale(.8)"><path class="b-stem" d="M26 112Q64 44 136 50"/><path class="b-leaf" d="M35.6 96.7C28.3 87.2 28.2 75.3 32.2 67.4C38.0 74.2 40.6 85.8 35.6 96.7z M44.4 85.7C53.8 78.3 65.5 78.2 73.3 82.3C66.6 88.1 55.2 90.6 44.4 85.7z M54.8 75.2C49.8 64.5 52.3 53.2 58.0 46.7C62.1 54.4 62.1 65.9 54.8 75.2z M66.0 66.5C76.7 61.8 87.7 64.6 94.0 70.5C86.3 74.4 74.9 74.0 66.0 66.5z M78.1 59.6C76.0 48.2 81.4 38.4 88.6 33.9C90.6 42.2 87.5 52.9 78.1 59.6z M91.0 54.5C102.3 52.8 111.7 58.4 115.9 65.8C107.6 67.5 97.1 64.1 91.0 54.5z M104.7 51.2C105.6 39.9 113.3 32.2 121.3 30.0C121.1 38.4 115.4 47.6 104.7 51.2z M119.2 49.6C130.3 50.8 137.7 58.5 139.6 66.5C131.4 66.1 122.4 60.3 119.2 49.6z M134.0 50.0C144.0 45.8 154.0 48.7 159.6 54.4C152.4 57.9 142.0 57.3 134.0 50.0z"/><g class="b-olive"><ellipse cx="67.8" cy="81.2" rx="5.4" ry="7" transform="rotate(20 67.8 81.2)"/><ellipse cx="88.3" cy="68.2" rx="5.4" ry="7" transform="rotate(35 88.3 68.2)"/><ellipse cx="95.8" cy="41.7" rx="5.4" ry="7" transform="rotate(50 95.8 41.7)"/></g></g>
+      <text x="80" y="158" text-anchor="middle" class="b-name">ΧΡΥΣΟΒΕΡΓΙ</text>
+      <path class="b-rule" d="M52 167h56"/>
+      <text x="80" y="179" text-anchor="middle" class="b-sub">THE GOLDEN BRANCH</text>
+      <text x="80" y="191" text-anchor="middle" class="b-sub">ΜΕΣΟΛΟΓΓΙ</text></svg>
